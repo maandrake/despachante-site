@@ -496,6 +496,7 @@ document.addEventListener("DOMContentLoaded", function () {
     })
       .then(async (response) => {
         if (response.ok) {
+          if (typeof window.marcosTrack === 'function') window.marcosTrack('generate_lead');
           setFormStatus(
             "Orçamento solicitado com sucesso! Em breve entraremos em contato.",
             "success"
@@ -530,3 +531,4 @@ document.addEventListener("DOMContentLoaded", function () {
       });
   });
 });
+
