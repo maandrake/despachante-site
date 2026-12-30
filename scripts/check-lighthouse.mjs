@@ -17,8 +17,7 @@ const thresholds = {
 };
 const pages = [
   { name: "Página principal", slug: "index", pathname: "/" },
-  { name: "Política de Privacidade", slug: "privacidade", pathname: "/privacidade.html" },
-  { name: "Termos de Uso", slug: "termos-de-uso", pathname: "/termos-de-uso.html" }
+  { name: "Termos de Uso e Política de Privacidade", slug: "politica-e-termos", pathname: "/politica-e-termos/" }
 ];
 const contentTypes = {
   ".css": "text/css; charset=utf-8",

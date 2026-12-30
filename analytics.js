@@ -14,7 +14,7 @@
   const panel = document.createElement('section');
   panel.className = 'analytics-consent';
   panel.setAttribute('aria-label', 'Preferências de estatísticas');
-  panel.innerHTML = '<h2>Estatísticas de navegação</h2><p>Podemos usar o Google Analytics para entender as visitas e melhorar o atendimento? A medição é opcional e não inclui os dados preenchidos no formulário. <a href="/privacidade.html#cookies">Saiba mais</a>.</p><div><button type="button" data-choice="granted">Aceitar estatísticas</button><button type="button" data-choice="denied">Recusar estatísticas</button></div>';
+  panel.innerHTML = '<h2>Estatísticas de navegação</h2><p>Podemos usar o Google Analytics para entender as visitas e melhorar o atendimento? A medição é opcional e não inclui os dados preenchidos no formulário. <a href="/politica-e-termos/#cookies">Saiba mais</a>.</p><div><button type="button" data-choice="granted">Aceitar estatísticas</button><button type="button" data-choice="denied">Recusar estatísticas</button></div>';
   panel.hidden = choice !== null;
   document.body.appendChild(panel);
   const settings = document.createElement('button');

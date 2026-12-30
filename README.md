@@ -39,6 +39,8 @@ Site institucional do Marcos Despachante, escritório especializado em documenta
 ├── 404.html
 ├── CNAME
 ├── index.html
+├── politica-e-termos/
+│   └── index.html
 ├── privacidade.html
 ├── termos-de-uso.html
 ├── robots.txt
@@ -110,7 +112,9 @@ Os limites mínimos do Lighthouse são: desempenho 75, acessibilidade 90, boas p
 
 ## Privacidade
 
-O formulário envia os dados informados ao Formspree. As finalidades, o prazo de retenção, os direitos dos titulares e os serviços externos utilizados estão descritos em [privacidade.html](privacidade.html). As condições de uso e as regras aplicáveis ao conteúdo do Google Maps estão em [termos-de-uso.html](termos-de-uso.html).
+A página pública [Termos de Uso e Política de Privacidade](politica-e-termos/index.html) reúne os dois documentos. Acesse `http://localhost:8000/politica-e-termos` e teste as âncoras `#termos-de-uso` e `#politica-de-privacidade`. Os endereços antigos `privacidade.html` e `termos-de-uso.html` redirecionam para as respectivas seções.
+
+O formulário usa o Formspree e vincula a declaração de ciência à seção de privacidade. O aviso de estatísticas aponta para `#cookies`.
 
 ## Avaliações do Google
 

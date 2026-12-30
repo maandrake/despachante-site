@@ -3,7 +3,7 @@ import path from "node:path";
 import process from "node:process";
 
 const root = process.cwd();
-const pages = ["index.html", "privacidade.html", "termos-de-uso.html", "404.html"];
+const pages = ["index.html", "politica-e-termos/index.html", "privacidade.html", "termos-de-uso.html", "404.html"];
 const failures = new Set();
 const idsByPage = new Map();
 let checkedReferences = 0;
@@ -114,6 +114,11 @@ for (const page of pages) {
   for (const reference of references) {
     await validateReference(page, reference);
   }
+}
+
+const analytics = await readFile(path.join(root, "analytics.js"), "utf8");
+for (const match of analytics.matchAll(/\bhref="([^"]+)"/g)) {
+  await validateReference("analytics.js", match[1]);
 }
 
 const css = await readFile(path.join(root, "styles.css"), "utf8");
