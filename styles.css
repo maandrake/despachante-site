@@ -533,8 +533,16 @@ header {
   text-align: center;
   margin-top: 24px;
   font-size: 0.95em;
-  color: #e0e0e0;
+  font-weight: 700;
+  color: #fff;
   letter-spacing: 0.5px;
+}
+
+@media (min-width: 769px) and (max-width: 1439px) {
+  .footer-copy {
+    font-size: clamp(0.85em, 1.1vw, 0.95em);
+    letter-spacing: normal;
+  }
 }
 
 /* Responsivo: 1200px */
@@ -1552,8 +1560,7 @@ body {
 }
 
 .privacy-notice a,
-.privacy-acknowledgement a,
-.footer-privacy-link {
+.privacy-acknowledgement a {
   color: #0063ba;
   font-weight: 700;
   text-underline-offset: 3px;
@@ -1588,10 +1595,14 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 10px 22px;
+  gap: 10px;
   /* Mantém os links centralizados e fora da área do WhatsApp flutuante. */
-  padding-inline: 120px;
+  padding-inline: 116px;
   text-wrap: balance;
+}
+
+.footer-copy > span:first-child {
+  padding-inline: 8px;
 }
 
 .footer-privacy-link {
@@ -1599,7 +1610,7 @@ body {
   align-items: center;
   min-height: 44px;
   padding: 8px;
-  color: #fff;
+  color: inherit;
 }
 
 /* Termos de Uso e Política de Privacidade */
@@ -2412,7 +2423,24 @@ a.google-review-author-name:focus-visible,
   text-underline-offset: 3px;
 }
 
+.footer-legal-links .analytics-settings {
+  letter-spacing: inherit;
+}
+
+@media (min-width: 769px) and (max-width: 1249px) {
+  .footer-copy,
+  .footer-legal-links {
+    column-gap: 4px;
+  }
+}
+
 @media (max-width: 768px) {
+  .footer-copy {
+    padding-inline: 72px;
+  }
+}
+
+@media (max-width: 600px) {
   .footer-copy {
     padding-inline: 0;
   }
