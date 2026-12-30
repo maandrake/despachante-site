@@ -1589,9 +1589,16 @@ body {
   align-items: center;
   justify-content: center;
   gap: 10px 22px;
+  /* Mantém os links centralizados e fora da área do WhatsApp flutuante. */
+  padding-inline: 120px;
+  text-wrap: balance;
 }
 
 .footer-privacy-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px;
   color: #fff;
 }
 
@@ -1695,8 +1702,10 @@ body {
   margin-top: 12px;
 }
 
-.privacy-section {
-  scroll-margin-top: 0;
+.privacy-section,
+.privacy-section h3[id] {
+  /* Compensa a redução do cabeçalho ao abrir um link direto. */
+  scroll-margin-top: 48px;
 }
 
 .privacy-section + .privacy-section {
@@ -2397,8 +2406,26 @@ a.google-review-author-name:focus-visible,
 .footer-legal-links {
   display: inline-flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 10px 18px;
+  gap: 0 10px;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .footer-copy {
+    padding-inline: 0;
+  }
+
+  .footer-legal-links {
+    padding-inline: 72px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-legal-links {
+    padding-inline: 64px;
+  }
 }
 
 .google-reviews-section [hidden] {
