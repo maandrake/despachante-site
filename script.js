@@ -405,6 +405,20 @@ window.addEventListener("scroll", function () {
 window.addEventListener("resize", handleScrollEffects);
 window.addEventListener("load", handleScrollEffects);
 
+// A fonte do site pode mudar as quebras de linha após a navegação para uma seção.
+const legalTarget = document.getElementById(window.location.hash.slice(1));
+if (legalTarget?.closest(".privacy-content")) {
+  window.addEventListener("load", async function () {
+    await document.fonts.ready;
+    // Aguarda o navegador aplicar o novo layout e ajustar a rolagem nativa.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (legalTarget.matches(":target")) {
+        legalTarget.scrollIntoView({ behavior: "instant" });
+      }
+    }));
+  });
+}
+
 // Formulário
 document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("orcamentoForm");
